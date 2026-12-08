@@ -1,11 +1,12 @@
-import CursorLayout from "./CursorIDE/CursorLayout";
-import { Toaster } from "@/components/ui/toaster";
+import ExhibitionTrain from "./train/ExhibitionTrain";
 
 const Home = () => {
   return (
     <>
-      <CursorLayout />
-      <Toaster />
+      <noscript>
+        <style>{`.train-group.arriving { transform: none; }`}</style>
+      </noscript>
+      <ExhibitionTrain />
     </>
   );
 };
