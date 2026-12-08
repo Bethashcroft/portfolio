@@ -2072,6 +2072,12 @@ body {
   right: 28px;
   bottom: 7%;
   z-index: 1;
+  box-sizing: border-box;
+  max-height: 88%;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(28, 43, 82, 0.35) transparent;
   padding: 18px 16px;
   border: 1px solid #d9c9a6;
   border-radius: 6px;
@@ -2116,7 +2122,7 @@ body {
   color: #6c5b4a;
 }
 
-@media (max-height: 640px) {
+@media (max-height: 820px) {
   .menu-card {
     padding: 10px 14px;
   }
@@ -2133,6 +2139,29 @@ body {
 
   .menu-list a {
     font-size: 15.5px;
+  }
+}
+
+@media (max-height: 600px) and (max-width: 760px) {
+  .menu-card {
+    padding: 8px 12px;
+  }
+
+  .menu-head {
+    margin-bottom: 0;
+    font-size: 17px;
+  }
+
+  .menu-list li {
+    padding: 3px 0;
+  }
+
+  .menu-list a {
+    font-size: 14.5px;
+  }
+
+  .menu-list span {
+    font-size: 12px;
   }
 }
 
