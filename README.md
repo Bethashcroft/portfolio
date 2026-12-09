@@ -102,6 +102,7 @@ src/app/
 ├── layout.tsx            Fonts, metadata and global styles
 ├── page.tsx              Renders the train
 ├── error.tsx             A fallback with my contact details if the train fails to load
+├── opengraph-image.png   The preview image shown when the site's link is shared
 └── train/
     ├── ExhibitionTrain.tsx   The scroll engine, sky palettes and scenery speed
     ├── World.tsx             The landscape behind the windows
