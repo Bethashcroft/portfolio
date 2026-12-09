@@ -12,10 +12,22 @@ const barlow = Barlow_Condensed({
   display: "swap",
 });
 
+const title = "Beth Ashcroft · Software Developer";
+const description =
+  "Beth Ashcroft is a software developer from Wigan: C# and SQL by trade, React and TypeScript by choice. Her career so far, laid out as a travelling exhibition on a night train.";
+
 export const metadata: Metadata = {
-  title: "Beth Ashcroft · Software Developer",
-  description:
-    "Beth Ashcroft is a software developer from Wigan: C# and SQL by trade, React and TypeScript by choice. Her career so far, laid out as a travelling exhibition on a night train.",
+  metadataBase: new URL("https://www.bethashcroft.com"),
+  title,
+  description,
+  openGraph: {
+    title,
+    description,
+    url: "/",
+    siteName: "Beth Ashcroft",
+    locale: "en_GB",
+    type: "website",
+  },
 };
 
 export const viewport: Viewport = {
