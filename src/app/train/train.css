@@ -1210,6 +1210,7 @@ body {
 
 .car-interior {
   position: relative;
+  isolation: isolate;
   top: var(--ceil);
   height: calc(var(--floor) - var(--ceil));
   display: flex;
@@ -2270,8 +2271,10 @@ body {
   cursor: pointer;
 }
 
-.top-link:hover {
-  background: rgba(255, 255, 255, 0.08);
+@media (hover: hover) {
+  .top-link:hover {
+    background: rgba(255, 255, 255, 0.08);
+  }
 }
 
 .pause-mobile {
@@ -2328,8 +2331,10 @@ body {
   cursor: pointer;
 }
 
-.journey-step:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.08);
+@media (hover: hover) {
+  .journey-step:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.08);
+  }
 }
 
 .journey-step:disabled {
@@ -2444,9 +2449,11 @@ body {
   transition: background 0.2s, color 0.2s;
 }
 
-.stop:hover {
-  border-color: var(--gold);
-  background: rgba(255, 255, 255, 0.1);
+@media (hover: hover) {
+  .stop:hover {
+    border-color: var(--gold);
+    background: rgba(255, 255, 255, 0.1);
+  }
 }
 
 .stop[aria-current] {
@@ -3002,6 +3009,30 @@ body {
   .landmark:first-child {
     left: 50%;
     transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 400px) {
+  .journey {
+    gap: 4px;
+    padding: 5px;
+  }
+
+  .journey-step {
+    width: 30px;
+  }
+
+  .ticket {
+    gap: 10px;
+    padding-inline: 10px;
+  }
+
+  .ticket-col--coach {
+    padding-right: 10px;
+  }
+
+  .ticket-value {
+    font-size: clamp(10px, calc(10vw - 19px), 18px);
   }
 }
 
