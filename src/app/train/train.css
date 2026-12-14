@@ -2947,15 +2947,25 @@ body {
   outline: none;
 }
 
-@media (max-width: 760px) {
-  .stops,
-  .ticket-label-long,
+@media (max-width: 839px) {
+  .stops {
+    gap: 4px;
+    padding: 0;
+  }
+
   .pause-desktop {
     display: none;
   }
 
   .pause-mobile {
     display: inline-flex;
+  }
+}
+
+@media (max-width: 760px) {
+  .stops,
+  .ticket-label-long {
+    display: none;
   }
 
   .brand-role {

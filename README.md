@@ -14,10 +14,11 @@ The site is a night train seen from the side, and every carriage is a small muse
 | A | The Early Years | History degrees, lunch rushes and a year at a museum |
 | B | The Bootcamps | Early projects and the Northcoders apprenticeship |
 | C | The Backend Era | Nearly four years of C#/.NET and SQL at HESA and Jisc |
-| D | Built on the Road | React apps built while travelling in 2026 |
+| D | Built on the Road | React apps from 2026, mostly built while travelling |
 | E | The Readers Universe | A dome car for my biggest project, with its genre worlds as planets overhead |
-| F | Off Duty | The sleeper car: books, football and a map of Europe |
-| G | Hire Beth | The dining car, with a contact form that issues you a ticket, or my email address if you'd rather write directly |
+| F | The Home Straight | Built at home after the trip: an MCP server in C# for bank data |
+| G | Off Duty | The sleeper car: books, football and a map of Europe |
+| H | Hire Beth | The dining car, with a contact form that issues you a ticket, or my email address if you'd rather write directly |
 
 ## How it's built
 

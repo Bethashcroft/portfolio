@@ -67,6 +67,34 @@ export const intents: Intent[] = [
       "Hello! I'm the conductor. Ask me about Beth's skills, her projects or the kind of job she's after, and I'll point you to the right carriage.",
   },
   {
+    id: "bank-feeds",
+    topic: "What's Bank Feeds MCP?",
+    examples: [
+      "tell me about the bank feeds project",
+      "what is Bank Feeds MCP",
+      "has she built an MCP server",
+      "MCP?",
+      "Model Context Protocol",
+      "has she used Claude",
+      "has she built tools for AI agents",
+      "has she worked with bank data",
+      "has she worked with financial data",
+      "fintech experience",
+      "has she built a data pipeline",
+      "data engineering experience",
+      "has she done ETL",
+      "the bakery project",
+      "what has she built since she got home",
+    ],
+    keywords: [
+      "mcp", "bank", "banks", "banking", "feeds", "fintech", "financial", "finance", "pipeline",
+      "etl", "claude", "anthropic", "agents", "statements", "bakery", "protocol",
+    ],
+    answer:
+      "Bank Feeds MCP takes messy statements from three made-up banks, cleans them into one Postgres database and serves them to Claude through an MCP server, so you can ask about a bakery's money. It's C# on .NET 10 with more than 300 tests, and the server can only read the data, never change it.",
+    go: { coach: "home-straight", exhibit: "bank-feeds" },
+  },
+  {
     id: "about",
     topic: "Who is Beth?",
     examples: [
@@ -296,7 +324,7 @@ export const intents: Intent[] = [
     ],
     keywords: [
       "azure", "cloud", "ci", "cd", "ci/cd", "devops", "deploy", "deployment", "docker", "pipelines",
-      "actions", "host", "hosted", "hosting", "render", "neon",
+      "actions", "host", "hosted", "hosting", "render", "neon", "pipeline",
     ],
     answer:
       "At Jisc she released through Azure DevOps. For the Readers Universe she runs the API in Docker on Render, the database on Neon and the tests on GitHub Actions, all on free plans.",
@@ -620,6 +648,7 @@ export const intents: Intent[] = [
       "how do you work",
       "are you an AI",
       "are you ChatGPT",
+      "are you Claude",
       "how does this chatbot work",
       "what model are you",
       "are you a real person",
@@ -672,7 +701,7 @@ export const intents: Intent[] = [
       "integrate",
     ],
     answer:
-      "She built a chatbot on Gemini 2.5 Flash Lite in React and TypeScript. And I'm part of her portfolio too: a small AI model that runs in your browser with no server at all.",
+      "She built a chatbot on Gemini 2.5 Flash Lite in React and TypeScript, and an MCP server in C# that lets Claude answer questions about a bakery's bank statements. And I'm part of her portfolio too: a small AI model that runs in your browser with no server at all.",
     go: { coach: "on-the-road", exhibit: "chat-bot" },
   },
   {
@@ -718,7 +747,7 @@ export const intents: Intent[] = [
       "bratislava", "tenerife", "canaria", "2026", "break", "countries", "cities", "visited", "visit",
     ],
     answer:
-      "In 2026 she spent six months travelling: Lisbon, Rome, Split, Bratislava, Gran Canaria and Tenerife, with a summer at home in the middle. She built her React projects along the way. Look out of the windows and you'll see the route.",
+      "In 2026 she spent six months travelling: Lisbon, Rome, Split, Bratislava, Gran Canaria and Tenerife, with a summer at home in the middle. She built most of her React projects along the way. Look out of the windows and you'll see the route.",
     go: { coach: "off-duty", exhibit: "europe" },
   },
   {

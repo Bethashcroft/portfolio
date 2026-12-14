@@ -3,6 +3,7 @@ import {
   Accessibility,
   Award,
   BadgeCheck,
+  Banknote,
   Bot,
   BookOpen,
   Briefcase,
@@ -292,7 +293,7 @@ export const carriages: Carriage[] = [
     years: "2026",
     intro: [
       "In 2026 I went travelling around Europe and taught myself the other half of the stack along the way.",
-      "Everything in this carriage was built between cities, in React and TypeScript.",
+      "Most of this carriage was built between cities, in React and TypeScript.",
     ],
     outcome: "SELF-TAUGHT IN REACT",
     board: { time: "2026", destination: "BUILT ON THE ROAD", status: "ON TIME" },
@@ -349,7 +350,7 @@ export const carriages: Carriage[] = [
       {
         id: "this-train",
         title: "This train",
-        date: "December 2026",
+        date: "June–August 2026",
         medium: "Next.js, TypeScript, Tailwind CSS",
         label:
           "The thing you're standing in. Free to run, with every animation written by hand.",
@@ -448,8 +449,42 @@ export const carriages: Carriage[] = [
     ],
   },
   {
-    id: "off-duty",
+    id: "home-straight",
     coach: "F",
+    title: "The Home Straight",
+    years: "December 2026",
+    intro: [
+      "Home from Europe and looking for my next role, so I got building.",
+      "Everything in this carriage was built at home in December, in C#.",
+    ],
+    outcome: "PORTFOLIO READY",
+    board: { time: "2026", destination: "HOME STRAIGHT", status: "ARRIVING" },
+    passing: { place: "Gran Canaria", when: "October 2026", landmark: "gran-canaria" },
+    wall: "#4a3524",
+    kind: "gallery",
+    exhibits: [
+      {
+        id: "bank-feeds",
+        title: "Bank Feeds MCP",
+        date: "December 2026",
+        medium: "C#, .NET 10, PostgreSQL, MCP, Docker",
+        label:
+          "Messy statements from three made-up banks, cleaned into one Postgres database and served to Claude through an MCP server.",
+        icon: Banknote,
+        star: true,
+        links: [live("https://bethashcroft.github.io/bank-feeds-mcp/"), code("bank-feeds-mcp")],
+        more: [
+          "Ask Claude if anything's worrying this month and it finds a made-up bakery's cash down 48% in three months, a regular customer who hasn't paid and a first payment of £7,450 to a new supplier.",
+          "Every row read is accounted for: loaded, skipped as a duplicate or held back with a reason. The database refuses an import where those don't add up.",
+          "The server can only read the database, and any answer with figures says if rows were held back or a month is missing, because Claude will repeat whatever it's told.",
+          "More than 300 tests, the database ones against a real Postgres. Claude wrote the code to rules I set, a second Claude reviewed it, and I approved every commit.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "off-duty",
+    coach: "G",
     title: "Off Duty",
     years: "Any time",
     intro: [
@@ -458,7 +493,7 @@ export const carriages: Carriage[] = [
     ],
     outcome: "BACK FROM EUROPE",
     board: { time: "ANY", destination: "OFF DUTY", status: "ON TIME" },
-    passing: { place: "Gran Canaria", when: "October 2026", landmark: "gran-canaria" },
+    passing: { place: "Tenerife", when: "November 2026", landmark: "tenerife" },
     wall: "#46223d",
     kind: "sleeper",
     exhibits: [
@@ -492,14 +527,14 @@ export const carriages: Carriage[] = [
         date: "2026",
         medium: "Paper, slightly crumpled",
         label:
-          "Lisbon, Rome, Split, Bratislava, Gran Canaria and Tenerife, with a summer at home in the middle. The projects in coach D were built along the way.",
+          "Lisbon, Rome, Split, Bratislava, Gran Canaria and Tenerife, with a summer at home in the middle. Most of the projects in coach D were built along the way.",
         icon: Map,
       },
     ],
   },
   {
     id: "hire-beth",
-    coach: "G",
+    coach: "H",
     title: "Hire Beth",
     years: "Now",
     intro: [
@@ -508,7 +543,7 @@ export const carriages: Carriage[] = [
     ],
     outcome: "YOUR COMPANY?",
     board: { time: "NOW", destination: "HIRE BETH", status: "YOUR MOVE" },
-    passing: { place: "Tenerife", when: "November 2026", landmark: "tenerife" },
+    passing: { place: "Home", when: "December 2026", landmark: "wigan" },
     wall: "#21402d",
     kind: "dining",
     exhibits: [],

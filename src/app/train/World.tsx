@@ -23,6 +23,7 @@ export const palettes: Palette[] = [
   { skyTop: "#1f2c5c", skyMid: "#5b4a7d", skyLow: "#cf767c", landFar: "#4f4a6e", landMid: "#353a52", landNear: "#1f2535", ground: "#2f3546", night: 0.45, speed: 1, sunY: 48, moonY: 40 },
   { skyTop: "#111a40", skyMid: "#2c2f63", skyLow: "#6b4f80", landFar: "#2f3156", landMid: "#22263f", landNear: "#151a2b", ground: "#1d2236", night: 0.75, speed: 1, sunY: 60, moonY: 16 },
   { skyTop: "#050818", skyMid: "#0c1330", skyLow: "#1c2450", landFar: "#1a1f3d", landMid: "#12162c", landNear: "#0b0e1d", ground: "#0f1325", night: 1, speed: 1, sunY: 60, moonY: 9 },
+  { skyTop: "#040714", skyMid: "#0b112b", skyLow: "#191f47", landFar: "#181c38", landMid: "#111429", landNear: "#0a0d1a", ground: "#0e1122", night: 1, speed: 1, sunY: 60, moonY: 8 },
   { skyTop: "#04060f", skyMid: "#0a0f26", skyLow: "#151b3d", landFar: "#161a33", landMid: "#0f1326", landNear: "#090b17", ground: "#0c0f1f", night: 1, speed: 1, sunY: 60, moonY: 7 },
   { skyTop: "#2a3d6e", skyMid: "#8b7ca6", skyLow: "#f4b89a", landFar: "#6c6f8f", landMid: "#4a5270", landNear: "#2b3047", ground: "#3d4560", night: 0.25, speed: 0.55, sunY: 40, moonY: 34 },
 ];
