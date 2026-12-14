@@ -16,8 +16,8 @@ The site is a night train seen from the side, and every carriage is a small muse
 | C | The Backend Era | Nearly four years of C#/.NET and SQL at HESA and Jisc |
 | D | Built on the Road | React apps from 2026, mostly built while travelling |
 | E | The Readers Universe | A dome car for my biggest project, with its genre worlds as planets overhead |
-| F | The Home Straight | Built at home after the trip: an MCP server in C# for bank data |
-| G | Off Duty | The sleeper car: books, football and a map of Europe |
+| F | Off Duty | The sleeper car: books, football and a map of Europe |
+| G | The Home Straight | Built at home after the trip: an MCP server in C# for bank data |
 | H | Hire Beth | The dining car, with a contact form that issues you a ticket, or my email address if you'd rather write directly |
 
 ## How it's built
@@ -28,7 +28,7 @@ There are no 3D, canvas or animation libraries. It's all React components, hand-
 - **The sky follows you.** As you scroll, the loop blends between colour palettes, one per carriage, and writes them to CSS custom properties. This moves the sun, moon and stars and changes the colour of the land.
 - **Scenery that keeps pace.** The hills, trees and telegraph poles are looping CSS animations. Their speed is set through the Web Animations API, so the browser animates them off the main thread.
 - **Real windows.** Each window is a see-through gap in the carriage wall, so you see the same moving landscape through every one.
-- **A landmark for every stop.** Each carriage has its place's landmark on the horizon: Wigan Pier's mill and the stadium, the 25 de Abril Bridge, the Colosseum, Split's bell tower, Bratislava Castle and the UFO Bridge, Roque Nublo and Teide. They are SVG drawings that fade from one to the next as you cross into a new carriage, and their windows light up after dark.
+- **A landmark for every stop.** Each carriage has its place's landmark on the horizon: Wigan Pier's mill and the stadium, the 25 de Abril Bridge, the Colosseum, Split's bell tower, Bratislava Castle and the UFO Bridge, and Teide. They are SVG drawings that fade from one to the next as you cross into a new carriage, and their windows light up after dark.
 - **Station displays.** The departures board, each carriage's "Now passing" sign and the journey bar are orange LED panels in the style of real station displays.
 - **The same landscape every time.** The scenery is drawn from a seeded random generator, so the server and the browser draw identical hills and towns.
 - **Accessible.**

@@ -449,42 +449,8 @@ export const carriages: Carriage[] = [
     ],
   },
   {
-    id: "home-straight",
-    coach: "F",
-    title: "The Home Straight",
-    years: "December 2026",
-    intro: [
-      "Home from Europe and looking for my next role, so I got building.",
-      "Everything in this carriage was built at home in December, in C#.",
-    ],
-    outcome: "PORTFOLIO READY",
-    board: { time: "2026", destination: "HOME STRAIGHT", status: "ARRIVING" },
-    passing: { place: "Gran Canaria", when: "October 2026", landmark: "gran-canaria" },
-    wall: "#4a3524",
-    kind: "gallery",
-    exhibits: [
-      {
-        id: "bank-feeds",
-        title: "Bank Feeds MCP",
-        date: "December 2026",
-        medium: "C#, .NET 10, PostgreSQL, MCP, Docker",
-        label:
-          "Messy statements from three made-up banks, cleaned into one Postgres database and served to Claude through an MCP server.",
-        icon: Banknote,
-        star: true,
-        links: [live("https://bethashcroft.github.io/bank-feeds-mcp/"), code("bank-feeds-mcp")],
-        more: [
-          "Ask Claude if anything's worrying this month and it finds a made-up bakery's cash down 48% in three months, a regular customer who hasn't paid and a first payment of £7,450 to a new supplier.",
-          "Every row read is accounted for: loaded, skipped as a duplicate or held back with a reason. The database refuses an import where those don't add up.",
-          "The server can only read the database, and any answer with figures says if rows were held back or a month is missing, because Claude will repeat whatever it's told.",
-          "More than 300 tests, the database ones against a real Postgres. Claude wrote the code to rules I set, a second Claude reviewed it, and I approved every commit.",
-        ],
-      },
-    ],
-  },
-  {
     id: "off-duty",
-    coach: "G",
+    coach: "F",
     title: "Off Duty",
     years: "Any time",
     intro: [
@@ -493,7 +459,7 @@ export const carriages: Carriage[] = [
     ],
     outcome: "BACK FROM EUROPE",
     board: { time: "ANY", destination: "OFF DUTY", status: "ON TIME" },
-    passing: { place: "Tenerife", when: "November 2026", landmark: "tenerife" },
+    passing: { place: "Canary Islands", when: "October–November 2026", landmark: "tenerife" },
     wall: "#46223d",
     kind: "sleeper",
     exhibits: [
@@ -529,6 +495,40 @@ export const carriages: Carriage[] = [
         label:
           "Lisbon, Rome, Split, Bratislava, Gran Canaria and Tenerife, with a summer at home in the middle. Most of the projects in coach D were built along the way.",
         icon: Map,
+      },
+    ],
+  },
+  {
+    id: "home-straight",
+    coach: "G",
+    title: "The Home Straight",
+    years: "December 2026",
+    intro: [
+      "Home from Europe and looking for my next role, so I got building.",
+      "Everything in this carriage was built at home in December, in C#.",
+    ],
+    outcome: "PORTFOLIO READY",
+    board: { time: "2026", destination: "HOME STRAIGHT", status: "ARRIVING" },
+    passing: { place: "Home", when: "December 2026", landmark: "wigan" },
+    wall: "#4a3524",
+    kind: "gallery",
+    exhibits: [
+      {
+        id: "bank-feeds",
+        title: "Bank Feeds MCP",
+        date: "December 2026",
+        medium: "C#, .NET 10, PostgreSQL, MCP, Docker",
+        label:
+          "Messy statements from three made-up banks, cleaned into one Postgres database and served to Claude through an MCP server.",
+        icon: Banknote,
+        star: true,
+        links: [live("https://bethashcroft.github.io/bank-feeds-mcp/"), code("bank-feeds-mcp")],
+        more: [
+          "Ask Claude if anything's worrying this month and it finds a made-up bakery's cash down 48% in three months, a regular customer who hasn't paid and a first payment of £7,450 to a new supplier.",
+          "Every row read is accounted for: loaded, skipped as a duplicate or held back with a reason. The database refuses an import where those don't add up.",
+          "The server can only read the database, and any answer with figures says if rows were held back or a month is missing, because Claude will repeat whatever it's told.",
+          "More than 300 tests, the database ones against a real Postgres. Claude wrote the code to rules I set, a second Claude reviewed it, and I approved every commit.",
+        ],
       },
     ],
   },

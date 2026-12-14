@@ -1159,12 +1159,16 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 0 var(--end-w);
   border-radius: 22px 22px 0 0 / 70% 70% 0 0;
   background: linear-gradient(#2b3b68, var(--navy) 60%, #141e3a);
   box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.08);
 }
 
 .car-plate {
+  position: sticky;
+  left: 16px;
+  right: 16px;
   font-family: var(--font-board);
   font-size: 11px;
   font-weight: 600;
@@ -1732,6 +1736,7 @@ body {
 .car--dome .car-roof {
   top: 9%;
   height: calc(var(--ceil) - 9%);
+  padding: 0 64px;
   border: 2px solid rgba(201, 164, 92, 0.55);
   border-bottom: none;
   border-radius: 140px 140px 0 0 / 100% 100% 0 0;
@@ -1739,6 +1744,10 @@ body {
     repeating-linear-gradient(90deg, transparent 0 118px, rgba(201, 164, 92, 0.5) 118px 121px),
     linear-gradient(rgba(150, 170, 255, 0.12), rgba(150, 170, 255, 0.04));
   box-shadow: inset 0 0 30px rgba(140, 160, 255, 0.12);
+}
+
+.car--dome .car-plate {
+  text-shadow: 0 0 3px #0b1124, 0 0 8px #0b1124;
 }
 
 .car--dome .bay-wall {

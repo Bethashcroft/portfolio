@@ -274,6 +274,7 @@ export const Landmarks = memo(function Landmarks() {
         return (
           <div
             key={section}
+            data-landmark={id}
             className={clsx("landmark", aboveRoof && "landmark--above-roof")}
             style={{ "--w": width, "--tint": tint } as CSSProperties}
           >

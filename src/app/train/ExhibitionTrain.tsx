@@ -82,6 +82,7 @@ export default function ExhibitionTrain() {
     const signs = Array.from(world.querySelectorAll<HTMLElement>(".passing-sign"));
     const landmarks = Array.from(world.querySelectorAll<HTMLElement>(".landmark"));
     const landmarkOpacity = landmarks.map((_, k): number => (k === 0 ? 1 : 0));
+    const sameAsNext = landmarks.map((el, k) => el.dataset.landmark === landmarks[k + 1]?.dataset.landmark);
     const passing = new Set<Animation>();
     let signSection = 0;
     let signTimer = 0;
@@ -178,8 +179,18 @@ export default function ExhibitionTrain() {
 
     const fadeLandmarks = (centre: number) => {
       landmarks.forEach((el, k) => {
-        const arriving = k === 0 ? 1 : smooth(clamp((centre - lefts[k]) / LANDMARK_FADE_PX, 0, 1));
-        const leaving = k === lefts.length - 1 ? 1 : smooth(clamp((lefts[k + 1] - centre) / LANDMARK_FADE_PX, 0, 1));
+        const arriving =
+          k === 0
+            ? 1
+            : sameAsNext[k - 1]
+              ? Number(centre >= lefts[k])
+              : smooth(clamp((centre - lefts[k]) / LANDMARK_FADE_PX, 0, 1));
+        const leaving =
+          k === lefts.length - 1
+            ? 1
+            : sameAsNext[k]
+              ? Number(centre < lefts[k + 1])
+              : smooth(clamp((lefts[k + 1] - centre) / LANDMARK_FADE_PX, 0, 1));
         const opacity = Math.round(Math.min(arriving, leaving) * 100) / 100;
         if (opacity === landmarkOpacity[k]) return;
         landmarkOpacity[k] = opacity;
